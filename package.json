@@ -31,7 +31,9 @@
     "vitest": "^5.1.0"
   },
   "resolutions": {
-    "mocha/**/minimatch": "^11.0.1"
+    "mocha/**/minimatch": "^11.0.10",
+    "mocha/glob": "^14.0.6",
+    "**/flat-cache/rimraf": "^6.1.5"
   },
   "scripts": {
     "start": "vite",
