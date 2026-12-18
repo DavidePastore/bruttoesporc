@@ -50,8 +50,8 @@ $ yarn preview
 See the Vite guide about [deploying a static site](https://vite.dev/guide/static-deploy) for more information.
 
 
-[ico-github-actions]: https://github.com/DavidePastore/bruttoesporc/workflows/Run%20tests/badge.svg?branch=master
+[ico-github-actions]: https://github.com/DavidePastore/bruttoesporc/actions/workflows/tests.yml/badge.svg?branch=master
 [ico-semistandard]: https://img.shields.io/badge/code%20style-semistandard-brightgreen.svg?style=flat-square
 
-[link-github-actions]: https://github.com/DavidePastore/bruttoesporc/actions?query=workflow%3A%22Run+tests%22
+[link-github-actions]: https://github.com/DavidePastore/bruttoesporc/actions/workflows/tests.yml
 [link-semistandard]: https://github.com/standard/semistandard
